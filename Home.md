@@ -1,4 +1,5 @@
 Welcome to the fishline wiki!
+
 Take your line to the next level.
 
 This wiki will cover:
@@ -8,4 +9,4 @@ This wiki will cover:
 * How-to create a Theme or a Style
 * How to create a Segment
 
-Thanks for reading
+Thanks for reading.
