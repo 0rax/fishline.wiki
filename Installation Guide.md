@@ -15,3 +15,10 @@ function fish_prompt
     fishline $status
 end
 ```
+
+If you have some problems with special characters, clone Powerline fonts and install them
+```sh
+git clone https://github.com/powerline/fonts
+cd fonts
+./install.sh
+```
