@@ -6,3 +6,6 @@
 * [GIT](https://github.com/0rax/fishline/wiki/Segments#git--)
 * [FULLPWD](https://github.com/0rax/fishline/wiki/Segments#fullpwd-)
 * [VFISH](https://github.com/0rax/fishline/wiki/Segments#vfish-)
+* [STATUS](https://github.com/0rax/fishline/wiki/Segments#status-)
+* [WRITE](https://github.com/0rax/fishline/wiki/Segments#write-)
+* [USERHOST](https://github.com/0rax/fishline/wiki/Segments#userhost-)
