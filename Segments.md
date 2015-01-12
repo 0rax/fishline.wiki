@@ -70,3 +70,30 @@ You can add this to your prompt by adding `VFISH` to `FLINE_PROMPT`.
 You can customize via two variables:
 * `FLCLR_VFISH_FG`: specify the foreground color of the segment (must be  valid color)
 * `FLCLR_VFISH_BG`: specify the background color of the segment (must be  valid color)
+
+## STATUS ![status_preview](https://raw.githubusercontent.com/0rax/fishline/screenshots/status.png "STATUS Preview")
+Defined as `FLSEG_VFISH` in _`segments/vfish.fish`_, this segment shows up if you are currently working under a `virtualfish` environment, in this case it show you the name of the current virtual environment in the segment.
+
+You can add this to your prompt by adding `VFISH` to `FLINE_PROMPT`.
+
+You can customize via two variables:
+* `FLCLR_VFISH_FG`: specify the foreground color of the segment (must be  valid color)
+* `FLCLR_VFISH_BG`: specify the background color of the segment (must be  valid color)
+
+## WRITE ![write_preview](https://raw.githubusercontent.com/0rax/fishline/screenshots/write.png "WRITE Preview")
+Defined as `FLSEG_VFISH` in _`segments/vfish.fish`_, this segment shows up if you are currently working under a `virtualfish` environment, in this case it show you the name of the current virtual environment in the segment.
+
+You can add this to your prompt by adding `VFISH` to `FLINE_PROMPT`.
+
+You can customize via two variables:
+* `FLCLR_VFISH_FG`: specify the foreground color of the segment (must be  valid color)
+* `FLCLR_VFISH_BG`: specify the background color of the segment (must be  valid color)
+
+## USERHOST ![userhost_preview](https://raw.githubusercontent.com/0rax/fishline/screenshots/userhost.png "USERHOST Preview")
+Defined as `FLSEG_VFISH` in _`segments/vfish.fish`_, this segment shows up if you are currently working under a `virtualfish` environment, in this case it show you the name of the current virtual environment in the segment.
+
+You can add this to your prompt by adding `VFISH` to `FLINE_PROMPT`.
+
+You can customize via two variables:
+* `FLCLR_VFISH_FG`: specify the foreground color of the segment (must be  valid color)
+* `FLCLR_VFISH_BG`: specify the background color of the segment (must be  valid color)
