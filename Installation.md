@@ -1,6 +1,7 @@
 Clone fishline where you want, for example here in `~/.config/fish/fishline`:
-
-`git clone https://github.com/0rax/fishline.git/ ~/.config/fish/fishline`
+```sh
+git clone https://github.com/0rax/fishline.git/ ~/.config/fish/fishline
+```
 
 Set in your `config.fish` this fishline path and source it.
 ```sh
