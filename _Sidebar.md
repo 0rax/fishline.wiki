@@ -1,3 +1,6 @@
+### [Home](https://github.com/0rax/fishline)
+### [Installation Guide](Installation Guide)
+### [Configuration](Configuration)
 ### [Segments](https://github.com/0rax/fishline/wiki/Segments)
 * [ARROW](https://github.com/0rax/fishline/wiki/Segments#arrow-)
 * [CLOCK](https://github.com/0rax/fishline/wiki/Segments#clock-)
