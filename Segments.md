@@ -10,3 +10,19 @@ You can add this to your prompt by adding `ARROW` to `FLINE_PROMPT`.
 You can customize via two variables:
 * `FLCLR_ARROW_FG`: it specify the foreground color of the segment (must be  valid color)
 * `FLCLR_ARROR_BG`: it specify the background color of the segment (must be  valid color)
+
+## CLOCK ![clock_preview](https://raw.githubusercontent.com/0rax/fishline/screenshots/clock.png "CLOCK Preview")
+Defined as `FLSEG_CLOCK` in _`segments/clock.fish`_, this segment is just a simple clock.
+
+You can add this to your prompt by adding `CLOCK` to `FLINE_PROMPT`.
+
+You can customize via two variables:
+* `FLCLR_CLOCK_FG`: it specify the foreground color of the segment (must be  valid color)
+* `FLCLR_CLOCK_BG`: it specify the background color of the segment (must be  valid color)
+
+## N
+Defined as `FLSEG_N` in _`segments/n.fish`_, this segment is basically a cariage return that close the previous segment without opening a new one.
+
+You can add this to your prompt by adding `N` to `FLINE_PROMPT`.
+
+You can not customize this segment.
