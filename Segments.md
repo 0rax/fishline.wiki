@@ -53,7 +53,7 @@ You can customize via fours variables:
 * `FLCLR_GIT_FG_DIRTY`: specify the foreground color of the segment when your workflow is dirty (must be  valid color)
 * `FLCLR_GIT_BG_DIRTY`: specify the background color of the segment when your workflow is dirty (must be  valid color)
 
-## FULLPWD ![fullpwd_preview](https://raw.githubusercontent.com/0rax/fishline/screenshots/fullpwd.png "ARROW Preview")
+## FULLPWD ![fullpwd_preview](https://raw.githubusercontent.com/0rax/fishline/screenshots/fullpwd.png "FULLPWD Preview")
 Defined as `FLSEG_FULLPWD` in _`segments/fullpwd.fish`_, this is a simple PWD segment showing your current working folder and the full path before.
 
 You can add this to your prompt by adding `FULLPWD` to `FLINE_PROMPT`.
@@ -61,3 +61,12 @@ You can add this to your prompt by adding `FULLPWD` to `FLINE_PROMPT`.
 You can customize via two variables:
 * `FLCLR_FULLPWD_FG`: specify the foreground color of the segment (must be  valid color)
 * `FLCLR_FULLPWD_BG`: specify the background color of the segment (must be  valid color)
+
+## VFISH ![vfish_preview](https://raw.githubusercontent.com/0rax/fishline/screenshots/virtualfish.png "VFISH Preview")
+Defined as `FLSEG_VFISH` in _`segments/vfish.fish`_, this segment shows up if you are currently working under a `virtualfish` environment, in this case it show you the name of the current virtual environment in the segment.
+
+You can add this to your prompt by adding `VFISH` to `FLINE_PROMPT`.
+
+You can customize via two variables:
+* `FLCLR_VFISH_FG`: specify the foreground color of the segment (must be  valid color)
+* `FLCLR_VFISH_BG`: specify the background color of the segment (must be  valid color)
