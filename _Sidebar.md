@@ -4,3 +4,4 @@
 * [N](https://github.com/0rax/fishline/wiki/Segments#n)
 * [PWD](https://github.com/0rax/fishline/wiki/Segments#pwd-)
 * [GIT](https://github.com/0rax/fishline/wiki/Segments#git--)
+* [FULLPWD](https://github.com/0rax/fishline/wiki/Segments#fullpwd-)
