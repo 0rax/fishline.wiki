@@ -53,7 +53,7 @@ You can customize via fours variables:
 * `FLCLR_GIT_FG_DIRTY`: specify the foreground color of the segment when your workflow is dirty (must be  valid color)
 * `FLCLR_GIT_BG_DIRTY`: specify the background color of the segment when your workflow is dirty (must be  valid color)
 
-## FULLPWD ![fullpwd_preview](https://raw.githubusercontent.com/0rax/fishline/screenshots/fullpwd.png "FULLPWD Preview")
+## FULLPWD ![fullpwd_preview](https://raw.githubusercontent.com/0rax/fishline/screenshots/fullpwd.png "FULLPWD Preview") ![fullpwd2_preview](https://raw.githubusercontent.com/0rax/fishline/screenshots/fullpwd2.png "FULLPWD2 Preview")
 Defined as `FLSEG_FULLPWD` in _`segments/fullpwd.fish`_, this is a simple PWD segment showing your current working folder and the full path before.
 
 You can add this to your prompt by adding `FULLPWD` to `FLINE_PROMPT`.
