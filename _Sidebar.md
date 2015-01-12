@@ -1,4 +1,4 @@
-### [Home](https://github.com/0rax/fishline)
+### [Home](https://github.com/0rax/fishline/wiki)
 ### [Installation Guide](Installation Guide)
 ### [Configuration](Configuration)
 ### [Segments](https://github.com/0rax/fishline/wiki/Segments)
