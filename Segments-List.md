@@ -1,1 +1,0 @@
-[ARROW](https://github.com/0rax/fishline/wiki/Segments#arrow-)
