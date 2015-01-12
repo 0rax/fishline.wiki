@@ -13,7 +13,8 @@ set FLINE_PWD_FG normal
 ```
 
 ### Customize your prompt
-You can customize your prompt using the `FISH_PROMPT` variable
+You can customize your prompt using the `FISH_PROMPT` variable.
+Add each segment you want to see in your prompt in CAPITALS (ommiting the `FLSEG_` part of the segment definition).
 ```sh
-set FLINE_PROMPT STATUS PWD WRITE N ARROW
+set FLINE_PROMPT WRITE CLOCK PWD WRITE N ARROW
 ```
