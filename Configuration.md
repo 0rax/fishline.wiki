@@ -8,12 +8,12 @@ source $FLINE_PATH/themes/default.fish
 You can change a specific color by overwritting the matching variable after sourcing your theme
 ```sh
 source $FLINE_PATH/themes/default.fish
-set FLINE_BG_HOME 26A
-set FLINE_FG_PWD normal
+set FLINE_HOME_BG 26A
+set FLINE_PWD_FG normal
 ```
 
 ### Customize your prompt
-You can customize your prompt using the FISH_PROMPT variable
+You can customize your prompt using the `FISH_PROMPT` variable
 ```sh
 set FLINE_PROMPT STATUS PWD WRITE N ARROW
 ```
