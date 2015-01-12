@@ -8,8 +8,8 @@ Defined as `FLSEG_ARROW` in _`segments/arrow.fish`_, this segment is just a simp
 You can add this to your prompt by adding `ARROW` to `FLINE_PROMPT`.
 
 You can customize via two variables:
-* `FLCLR_ARROW_FG`: it specify the foreground color of the segment (must be  valid color)
-* `FLCLR_ARROR_BG`: it specify the background color of the segment (must be  valid color)
+* `FLCLR_ARROW_FG`: specify the foreground color of the segment (must be  valid color)
+* `FLCLR_ARROR_BG`: specify the background color of the segment (must be  valid color)
 
 ## CLOCK ![clock_preview](https://raw.githubusercontent.com/0rax/fishline/screenshots/clock.png "CLOCK Preview")
 Defined as `FLSEG_CLOCK` in _`segments/clock.fish`_, this segment is just a simple clock.
@@ -17,8 +17,8 @@ Defined as `FLSEG_CLOCK` in _`segments/clock.fish`_, this segment is just a simp
 You can add this to your prompt by adding `CLOCK` to `FLINE_PROMPT`.
 
 You can customize via two variables:
-* `FLCLR_CLOCK_FG`: it specify the foreground color of the segment (must be  valid color)
-* `FLCLR_CLOCK_BG`: it specify the background color of the segment (must be  valid color)
+* `FLCLR_CLOCK_FG`: specify the foreground color of the segment (must be  valid color)
+* `FLCLR_CLOCK_BG`: specify the background color of the segment (must be  valid color)
 
 ## N
 Defined as `FLSEG_N` in _`segments/n.fish`_, this segment is basically a cariage return that close the previous segment without opening a new one.
@@ -26,3 +26,29 @@ Defined as `FLSEG_N` in _`segments/n.fish`_, this segment is basically a cariage
 You can add this to your prompt by adding `N` to `FLINE_PROMPT`.
 
 You can not customize this segment.
+
+## PWD ![pwd_preview](https://raw.githubusercontent.com/0rax/fishline/screenshots/pwd.png "PWD Preview")
+Defined as `FLSEG_PWD` in _`segments/clock.pwd`_, this segment is showing you your current working directory with previous folder shortened to 1 character as well as if your base directory is your `$HOME` or the root folder.
+
+You can add this to your prompt by adding `PWD` to `FLINE_PROMPT`.
+
+You can customize via four variables:
+* `FLCLR_PWD_FG`: specify the foreground color of the second part of the segment (must be  valid color)
+* `FLCLR_PWD_BG`: specify the background color of the second part of the segment (must be  valid color)
+* `FLCLR_PWD_FG_HOME`: specify the foreground color of the home part of the segment (must be  valid color)
+* `FLCLR_PWD_BG_HOME`: specify the background color of the home part of the segment (must be  valid color)
+
+## GIT ![git_clean_preview](https://raw.githubusercontent.com/0rax/fishline/screenshots/git-clean.png "GIT Clean Preview") ![git_dirty_preview](https://raw.githubusercontent.com/0rax/fishline/screenshots/git-dirty.png "GIT Dirty Preview")
+Defined as `FLSEG_GIT` in _`segments/git.pwd`_, this segment show the current status of your GIT repository. It only shows up when you are in a GIT repository.
+
+It show you how many commit you are ahead, behind, as well as if you have change to commit, untracked files, ...
+
+This segment consider your workflow clean if there's nothing to commit and no untracked file.
+
+You can add this to your prompt by adding `GIT` to `FLINE_PROMPT`.
+
+You can customize via fours variables:
+* `FLCLR_GIT_FG_CLEAN`: specify the foreground color of the segment when your workflow is clean (must be  valid color)
+* `FLCLR_GIT_BG_CLEAN`: specify the background color of the segment when your workflow is clean (must be  valid color)
+* `FLCLR_GIT_FG_DIRTY`: specify the foreground color of the segment when your workflow is dirty (must be  valid color)
+* `FLCLR_GIT_BG_DIRTY`: specify the background color of the segment when your workflow is dirty (must be  valid color)
