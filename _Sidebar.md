@@ -1,6 +1,8 @@
 ### [Home](https://github.com/0rax/fishline/wiki)
 ### [Installation Guide](Installation Guide)
 ### [Configuration](Configuration)
+* [Choose a theme](https://github.com/0rax/fishline/wiki/Configuration#choose-a-theme)
+* [Customize your prompt](https://github.com/0rax/fishline/wiki/Configuration#customize-your-prompt)
 ### [Segments](https://github.com/0rax/fishline/wiki/Segments)
 * [ARROW](https://github.com/0rax/fishline/wiki/Segments#arrow-)
 * [CLOCK](https://github.com/0rax/fishline/wiki/Segments#clock-)
