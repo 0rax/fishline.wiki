@@ -3,7 +3,7 @@
 ### [Installation Guide](Installation Guide)
 
 ### [Configuration](Configuration)
-* [Choose a theme](https://github.com/0rax/fishline/wiki/Configuration#choose-a-theme)
+* [Choose a theme](https://github.com/0rax/fishline/wiki/Configuration#choosing-a-theme)
 * [Customize your prompt](https://github.com/0rax/fishline/wiki/Configuration#customize-your-prompt)
 
 ### [Segments](https://github.com/0rax/fishline/wiki/Segments)
