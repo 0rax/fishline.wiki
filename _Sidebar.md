@@ -19,8 +19,8 @@
 * [USERHOST](https://github.com/0rax/fishline/wiki/Segments#userhost-)
 
 ### [Development](Development)
-* [Create a segment]()
-* [Create a theme]()
+* [Segment Creation]()
+* [Theme Creation]()
 * [Fishline Events](https://github.com/0rax/fishline/wiki/Development#fishline-events)
 * [Fishline Internals](https://github.com/0rax/fishline/wiki/Development#fishline-internals)
 * [Naming Convention]()
