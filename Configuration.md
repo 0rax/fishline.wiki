@@ -1,4 +1,4 @@
-### Choose a theme
+### Choosing a theme
 You can choose a theme within those availlable in this repository or by creating yours.
 
 To use use it just source it in your `config.fish`:
