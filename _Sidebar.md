@@ -23,4 +23,4 @@
 * [Theme Creation]()
 * [Fishline Events](https://github.com/0rax/fishline/wiki/Development#fishline-events)
 * [Fishline Internals](https://github.com/0rax/fishline/wiki/Development#fishline-internals)
-* [Naming Convention]()
+* [Naming Convention](https://github.com/0rax/fishline/wiki/Naming-Convention)
