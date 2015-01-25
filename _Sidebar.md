@@ -18,7 +18,7 @@
 * [WRITE](https://github.com/0rax/fishline/wiki/Segments#write-)
 * [USERHOST](https://github.com/0rax/fishline/wiki/Segments#userhost-)
 
-### [Development]()
+### [Development](Development)
 * [Create a segment]()
 * [Create a theme]()
 * [Events]()
