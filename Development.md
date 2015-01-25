@@ -7,10 +7,34 @@ In this file you have to create a function called `FLSEG_SEGMENT_NAME` with the 
 
 This function will be the core of you segment, do what you want here, you might want to call `FLINT_CLOSE BG FG` to close the previous segment and open your with the right color.
 
-To load you new segment inside your prompt, reload Fishline
+To load you new segment inside your prompt, reload fishline by calling `FLINT_RELOAD` in your terminal and add you segment name to your prompt as follow:
+```Fish
+> FLINT_RELOAD
+> set FLINE_PROMPT $FLINE_PROMPT SEGMENT_NAME
+```
+
+You might want to add your own glyph variable or own color variables to it, please add a default color to `themes/default.fish` when using a `FCLR_*` value.
+
+See the [Naming Convention](Naming Convention) for more information about segment glyphs/colors/variables.
+
+To debug your segment more easily, you will just need to call `FLINT_RELOAD` each time you make a change. (Fishline load your segment function during its initialisation, that's why you have to reload it)
 
 ### Theme Creation
+Theme creation is easy, it the next step to customize your prompt. A theme is a file placed wherever you want that is sourced after fishline initalisation.
 
+You can create yours by creating a file and settings the colors you want to the `FLCLR_` variables of your segment. It must be a valid fish `setcolor` value.
+
+You don't have to set all the colors for all the segment, the default theme is here for that.
+
+Example:
+```Fish
+#File: lama.sh
+set FLCLR_GIT_BG_DIRTY 800
+set FLCLR_GIT_FG_DIRTY orange
+...
+```
+
+Feel free to create a pull request with your theme, in this case put it inside the `themes/` folders before sending it.
 
 ### Fishline Events
 Events are a special part of Fishline, and not something used a lot.
