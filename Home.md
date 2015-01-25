@@ -1,6 +1,6 @@
 Welcome to the fishline wiki!
 
-Fishline is a customizable and hackable prompt for the [Fish shell](http://fishshell.com/), it has the particularity to only need `fish` to work.
+Fishline is a customizable and hackable prompt for the [Fish shell](http://fishshell.com/), it has the particularity to only need fish to work.
 
 It has been created as a replacement of [Powerline-Shell](https://github.com/milkbikis/powerline-shell) as I wanted a Powerline style prompt made 100% in pure fish script. Fish script is awesome and has a lot of cool feature, like event based function call. It seemed to me that I could make something faster than Powerline-Shell with some fish script.
 
