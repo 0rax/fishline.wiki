@@ -14,7 +14,6 @@ This wiki will cover:
 * [Installation Guide](Installation Guide)
 * [How-to Configure](Configuration)
 * [Availlable Segments](Segments)
-* [How-to create a Theme or a Style](Theming and Styling)
-* [How to create a Segment](Segment Creation)
+* [How-to Contribute to the Project (Theme or Segment)](Development)
 
 Thanks for reading.
