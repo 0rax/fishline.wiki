@@ -15,5 +15,6 @@ This wiki will cover:
 * [How-to Configure](Configuration)
 * [Availlable Segments](Segments)
 * [How-to Contribute to the Project (Theme or Segment)](Development)
+* [Naming Convention](Naming Convention)
 
 Thanks for reading.
