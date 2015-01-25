@@ -43,15 +43,25 @@ Defined as `FLSEG_GIT` in _`segments/git.pwd`_, this segment show the current st
 
 It show you how many commit you are ahead, behind, as well as if you have change to commit, untracked files, ...
 
-This segment consider your workflow clean if there's nothing to commit and no untracked file.
-
 You can add this to your prompt by adding `GIT` to `FLINE_PROMPT`.
 
-You can customize via fours variables:
+This segment will show you:
+* `➦ commit`: if you are detached from HEAD
+* ` branch`: if your workflow is clean
+* ` branch X↑X↓`: if you have some commit ahead or behind upstream
+* ` master ×`: if you have untracked files
+* ` master +`: if you have unstaged files with no untracked files
+* ` master •`: if all your current modifications have been staged
+
+This segment consider your workflow clean if there's nothing to commit or stage and no untracked file.
+
+You can customize via six variables:
 * `FLCLR_GIT_FG_CLEAN`: specify the foreground color of the segment when your workflow is clean (must be  valid color)
 * `FLCLR_GIT_BG_CLEAN`: specify the background color of the segment when your workflow is clean (must be  valid color)
 * `FLCLR_GIT_FG_DIRTY`: specify the foreground color of the segment when your workflow is dirty (must be  valid color)
 * `FLCLR_GIT_BG_DIRTY`: specify the background color of the segment when your workflow is dirty (must be  valid color)
+* `FLCLR_GIT_FG_DETACHED`: specify the foreground color of the segment when your current commit is detached from HEAD
+* `FLCLR_GIT_BG_DETACHED`: specify the background color of the segment when your current commit is detached from HEAD
 
 ## FULLPWD ![fullpwd_preview](https://raw.githubusercontent.com/0rax/fishline/screenshots/fullpwd.png "FULLPWD Preview") ![fullpwd2_preview](https://raw.githubusercontent.com/0rax/fishline/screenshots/fullpwd2.png "FULLPWD2 Preview")
 Defined as `FLSEG_FULLPWD` in _`segments/fullpwd.fish`_, this is a simple PWD segment showing your current working folder and the full path before.
