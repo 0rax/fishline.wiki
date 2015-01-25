@@ -28,7 +28,7 @@ You don't have to set all the colors for all the segment, the default theme is h
 
 Example:
 ```Fish
-#File: lama.sh
+# File: lama.sh
 set FLCLR_GIT_BG_DIRTY 800
 set FLCLR_GIT_FG_DIRTY orange
 ...
