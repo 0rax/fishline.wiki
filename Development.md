@@ -8,7 +8,7 @@ In this file you have to create a function called `FLSEG_SEGMENT_NAME` with the 
 This function will be the core of you segment, do what you want here, you might want to call `FLINT_CLOSE BG FG` to close the previous segment and open your with the right color.
 
 To load you new segment inside your prompt, reload fishline by calling `FLINT_RELOAD` in your terminal and add you segment name to your prompt as follow:
-```Fish
+```sh
 > FLINT_RELOAD
 > set FLINE_PROMPT $FLINE_PROMPT SEGMENT_NAME
 ```
