@@ -22,5 +22,5 @@
 * [Create a segment]()
 * [Create a theme]()
 * [Events]()
-* [Fishline internals]()
+* [Fishline internals](https://github.com/0rax/fishline/wiki/Development#fishline-internals)
 * [Naming convention]()
