@@ -12,7 +12,7 @@ end
 
 You can see a complete list of the available segments in the [Segments section](https://github.com/0rax/fishline/wiki/Segments) of this wiki.
 
-## Use fishline as your fish_right_prompt
+## Using fishline as your fish_right_prompt
 Fishline is also able to print `fish_right_prompt` compatible output. It works exactly the same as when you are using it for your `fish_prompt`, you just need to call it with the `-l` option in your `fish_right_prompt`.
 ```sh
 function fish_right_prompt
