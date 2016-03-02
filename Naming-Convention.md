@@ -1,3 +1,5 @@
+##### :construction: This page is deprecated with the release of Fishline v2.0.0 and need to be updated :construction: 
+
 As fishline uses a lot of function and variable, we decided to define a naming convention to make code more readable and clearer for everyone.
 
 ### Segments

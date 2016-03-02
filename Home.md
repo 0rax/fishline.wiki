@@ -13,7 +13,7 @@ Take your line to the next level.
 This wiki will cover:
 * [Installation Guide](Installation Guide)
 * [How-to Configure](Configuration)
-* [Availlable Segments](Segments)
+* [Available Segments](Segments)
 * [How-to Contribute to the Project (Theme or Segment)](Development)
 * [Naming Convention](Naming Convention)
 

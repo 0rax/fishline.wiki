@@ -1,3 +1,5 @@
+##### :construction: This page is deprecated with the release of Fishline v2.0.0 and need to be updated :construction: 
+
 Please consider reading the [Naming Convetion](Naming Convention) before making a new segment or a new theme. It's here to make everything more readable and clear for everyone.
 
 ### Segment Creation
@@ -49,7 +51,7 @@ function FLEVENT_NAME --on-event ARG
 end
 
 # You can call your event in the same file if it need to be done at fishline startup
-FLEVENT_NAME 
+FLEVENT_NAME
 ```
 
 ### Fishline Internals
