@@ -4,8 +4,8 @@
 
 ### [Configuration](Configuration)
 * [Customize your prompt](https://github.com/0rax/fishline/wiki/Configuration#customizing-your-prompt)
-* [Using fishline as your fish_right_prompt](https://github.com/0rax/fishline/wiki/Configuration#using-fishline-as-your-fish_right_prompt)
-* [Customizing the color scheme of your prompt](https://github.com/0rax/fishline/wiki/Configuration#customizing-the-color-scheme-of-your-prompt)
+* [fish_right_prompt](https://github.com/0rax/fishline/wiki/Configuration#using-fishline-as-your-fish_right_prompt)
+* [Color scheme](https://github.com/0rax/fishline/wiki/Configuration#customizing-the-color-scheme-of-your-prompt)
 
 ### [Segments](https://github.com/0rax/fishline/wiki/Segments)
 * [ARROW](https://github.com/0rax/fishline/wiki/Segments#arrow-)
