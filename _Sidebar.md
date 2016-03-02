@@ -23,7 +23,7 @@
 * [VFISH](https://github.com/0rax/fishline/wiki/Segments#vfish-)
 * [WRITE](https://github.com/0rax/fishline/wiki/Segments#write-)
 
-### [Development](Development)
+### [Development](Development) (Deprecated)
 * [Segment Creation]()
 * [Theme Creation]()
 * [Fishline Events](https://github.com/0rax/fishline/wiki/Development#fishline-events)
