@@ -1,6 +1,6 @@
 Now that fishline is installed, you might customize the segments you want to use or maybe use some as an `fish_right_prompt`.
 
-## Customizing your prompt
+## Customizing your prompt
 The first thing you might wan to do is to change the different segment shown as your prompt. By default fishline will run using `STATUS JOBS PWD GIT WRITE N ROOT` as its segments.
 
 To change this behavior you just have to pass which segment you want to use to fishline when you call it in your `fish_prompt` function. Note that each segment name should be written in CAPITALS.
@@ -12,7 +12,7 @@ end
 
 You can see a complete list of the available segments in the [Segments section](https://github.com/0rax/fishline/wiki/Segments) of this wiki.
 
-## Using fishline as your fish_right_prompt
+## Using fishline as your fish_right_prompt
 Fishline is also able to print `fish_right_prompt` compatible output. It works exactly the same as when you are using it for your `fish_prompt`, you just need to call it with the `-l` option in your `fish_right_prompt`.
 ```sh
 function fish_right_prompt
@@ -21,7 +21,7 @@ function fish_right_prompt
 end
 ```
 
-## Customizing the color scheme of your prompt
+## Customizing the color scheme of your prompt
 You can change the color scheme used by fishline using an available theme or by modifying specific environment variable.
 
 By default fishline will load it's theme from `themes/default.fish` but there is other theme available in the same folder that you might want to try out or create your own.
