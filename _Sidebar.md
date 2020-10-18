@@ -1,6 +1,6 @@
 ### [Home](https://github.com/0rax/fishline/wiki)
 
-### [Installation Guide](Installation Guide)
+### [[Installation Guide|Installation Guide]]
 
 ### [Configuration](Configuration)
 * [Customize your prompt](https://github.com/0rax/fishline/wiki/Configuration#customizing-your-prompt)
