@@ -11,10 +11,10 @@ All pull request are welcomed and will be reviewed as soon as possible.
 Take your line to the next level.
 
 This wiki will cover:
-* [Installation Guide](Installation Guide)
+* [[Installation Guide|Installation Guide]]
 * [How-to Configure](Configuration)
 * [Available Segments](Segments)
 * [How-to Contribute to the Project (Theme or Segment)](Development)
-* [Naming Convention](Naming Convention)
+* [[Naming Convention|Naming Convention]]
 
 Thanks for reading.
