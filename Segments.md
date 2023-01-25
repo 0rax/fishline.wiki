@@ -76,7 +76,7 @@ You can customize via four variables:
 * `FLCLR_ROOT_FG_ROOT`: specify the foreground color of the segment when `user == root` (must be  valid color)
 * `FLCLR_ROOT_BG_ROOT`: specify the background color of the segment when `user == root` (must be  valid color)
 
-## SIGSTATUS ![sigstatus_preview](https://raw.githubusercontent.com/0rax/fishline/screenshots/sigstatus.png "SIGSTATUS Preview")
+## SIGSTATUS ![sigstatus_preview](https://raw.githubusercontent.com/0rax/fishline/screenshots/sigstatus.png "SIGSTATUS Preview")
 Defined as `FLSEG_SIGSTATUS` in _`segments/sigstatus.fish`_, this segment shows up when the return code of the last command is greater than 0, in this case it will show it in the segment. If the return code of the last command was caused by a signal the signal name will be shown instead of the return code.
 
 You can customize via two variables:
